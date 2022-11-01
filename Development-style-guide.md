@@ -6,6 +6,9 @@
 **These are protected branches, changes can only be persisted to them via PR (Pull Request)**
 * SIT_branch: test environment. 
 * UAT_branch: Staging environment (tests will be done by your actual users).
+
+**_Please note you won't be able to push any changes directly to these._**
+
 * User-stories/US-[user-story-number]-[description]: User story branch created by a developer who is solving the story.
 Please note this is the branch that needs to be pushed up to SIT_branch via PR.
 
