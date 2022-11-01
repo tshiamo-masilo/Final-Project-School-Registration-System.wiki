@@ -1,8 +1,14 @@
-Welcome to the Geeks4Learning wiki!
+# Welcome to the Geeks4Learning wiki!
 
-Please adhere to these standards when you are:
 
-Creating a new branch to solve a user story
+## Branch naming standards:
+
+**These are protected branches, changes can only be persisted to them via PR (Pull Request)**
+* SIT_branch: test environment. 
+* UAT_branch: Staging environment (tests will be done by your actual users).
+* User-stories/US-[user-story-number]-[description]: User story branch created by a developer who is solving the story.
+Please note this is the branch that needs to be pushed up to SIT_branch via PR.
+
 Create the branch under the User-stories denoted by **User-stories/US-[user story number]-[description]**
 The result will look as follows:
 
